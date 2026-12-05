@@ -18,7 +18,7 @@ for i in range(32):
    if 0<=lf<8 and 0<=lr<8:(ju if dr>0 else jd).append((j,lr*4+lf//2))
  SU[i],SD[i],JU[i],JD[i]=tuple(su),tuple(sd),tuple(ju),tuple(jd)
 AB=(0,2,4,7,11,16,22)
-KV=260
+KV=300
 TT={};N=[0];CP=[14000]
 class Ab(Exception):pass
 def bits(x):
